@@ -6,7 +6,11 @@
 
 An ongoing artistic and computational investigation into the organization of information across mathematical, biological and planetary systems.
 
-S. A. Chavarría · Artist, writer, researcher and professor.
+S. A. Chavarría is an Assistant Professor at the Rhode Island School of Design (RISD) and a former Post-MFA Teaching Fellow at Brown University, where she received an MFA in Literary Arts specializing in Computational Language Arts.
+
+Her teaching and research investigate the relationship between artificial intelligence, language, cognition and consciousness, with particular attention to the ways synthetic intelligence transforms human capacities for perception, understanding and knowledge production.
+
+Through an ongoing inquiry into cognitive aesthetics, her artistic and computational practice explores aesthetic experience as a means of cognitive transformation. The research develops through sustained intellectual engagement with an ecology of artificial intelligences across different models and architectures.
 
 Developed through sustained research in conversation with artificial intelligence.
 
