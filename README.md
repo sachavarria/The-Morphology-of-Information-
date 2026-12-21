@@ -24,7 +24,7 @@ The experimental findings remain exploratory and open to independent verificatio
 
 ## Sources and reproducibility
 
-Open **index.html** in a browser. All four comparisons work offline. Select a domain, trace a motif or confluence, and move the spatial transformation slider. The same selected nodes remain highlighted in the source and control. Export both edge lists as CSV or save the complete pair as JSON for local reloading.
+Open **index.html** in a browser. All four comparisons work offline. The opening drawings automatically move from a ring to a layout based on connectivity or river geography and back. Pause at any point to inspect the form. With reduced motion enabled, press Play to begin. The curves straighten as nodes move. Each stroke represents a link in the source graph. The outer ticks are registration marks. Select **Compare with a rewired network** to trace a motif or a confluence. Phones show one graph at a time. Use **Drawing options** to change layouts or filter connections. **Contents** opens the research chapters and data sources. Space Grotesk and its SIL Open Font License are embedded in the HTML. The same selected nodes remain highlighted in the source and control. Export both edge lists as CSV or save the complete pair as JSON for local reloading.
 
 The mathematical sample is retained from Edition 02. Three open studies now accompany it. They explore gene regulation during a transition to blood cells, modeled neuropeptide signaling in C. elegans and a tree derived from mapped Mississippi channels. [Sources, rights, methods and rebuild instructions](STUDIES.md) document the transformations.
 
